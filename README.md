@@ -16,12 +16,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Blood-Moon-059/Leetcode/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/Blood-Moon-059/Leetcode/tree/master/0069-sqrtx) |
 ## Binary Search
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Blood-Moon-059/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0069-sqrtx](https://github.com/Blood-Moon-059/Leetcode/tree/master/0069-sqrtx) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Blood-Moon-059/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Blood-Moon-059/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
